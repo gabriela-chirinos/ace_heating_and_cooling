@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+
+# Agent / DB files
+agentdb.rvf
+agentdb.rvf.lock
+ruvector.db
+.firecrawl/
+
+# Client notes (keep local)
+Client info /
